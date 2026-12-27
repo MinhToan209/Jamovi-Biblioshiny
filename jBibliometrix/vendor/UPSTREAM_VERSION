@@ -1,0 +1,7 @@
+Repository: https://github.com/MinhToan209/biblioshiny_ollama
+Commit: 56574a42cf60dcce5a8cec848f3210b4fe73c146
+CommitDate: 2026-07-27T19:59:51+07:00
+CommitSubject: remove redundant license files
+Package: bibliometrix
+PackageVersion: 5.4.1.9001
+PinnedAt: 2026-12-27

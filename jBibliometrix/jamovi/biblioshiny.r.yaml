@@ -1,0 +1,26 @@
+---
+name: biblioshiny
+title: Biblioshiny
+jrs: '1.1'
+
+items:
+    - name: applicationStatus
+      title: Application status
+      type: Preformatted
+
+    - name: serverInfo
+      title: Server details
+      type: Preformatted
+
+    - name: startupMessages
+      title: Startup and action messages
+      type: Preformatted
+
+    - name: errorDetails
+      title: Error details
+      type: Preformatted
+
+    - name: troubleshooting
+      title: Troubleshooting
+      type: Preformatted
+...

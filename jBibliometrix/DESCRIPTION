@@ -1,0 +1,18 @@
+Package: jBibliometrix
+Type: Package
+Title: Biblioshiny Bibliometric Analysis with Ollama Support
+Version: 1.0.0
+Authors@R: person("MinhToan", role = c("aut", "cre"),
+    email = "MinhToan209@users.noreply.github.com")
+Author: MinhToan
+Maintainer: MinhToan <MinhToan209@users.noreply.github.com>
+Date: 2026-12-27
+Description: A jamovi module that launches the customized Ollama-enabled
+    Biblioshiny application from a pinned local bibliometrix source package.
+    The Shiny application runs in an independent Rscript process and is opened
+    in the system browser after it becomes ready.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: jmvcore (>= 0.8.5), R6, processx, ps, curl, jsonlite
+RoxygenNote: 7.3.2

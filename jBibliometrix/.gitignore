@@ -1,0 +1,26 @@
+# R and build artifacts
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+*.jmo
+build/
+build*/
+temp/
+man/
+.DS_Store
+.Rproj.user/
+inst/doc
+tests/testthat/Rplots.pdf
+
+# Generated jamovi files (recreated by jmvtools::prepare)
+R/00jmv.R
+R/biblioshiny.h.R
+jamovi/biblioshiny.u.yaml
+jamovi/biblioshiny.js
+jamovi/0000.yaml
+jamovi/jamovi.yaml
+jamovi/jamovi-full.yaml
+build/

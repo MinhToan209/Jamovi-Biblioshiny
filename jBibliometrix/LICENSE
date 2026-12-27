@@ -1,0 +1,10 @@
+jBibliometrix is distributed under the GNU General Public License,
+version 3 (GPL-3). See https://www.gnu.org/licenses/gpl-3.0.html.
+
+The bundled customized source package in inst/biblioshiny_ollama/ is
+bibliometrix 5.4.1.9001 from
+https://github.com/MinhToan209/biblioshiny_ollama at commit
+56574a42cf60dcce5a8cec848f3210b4fe73c146. Its DESCRIPTION declares
+License: GPL-3. The upstream Ollama integration files are preserved
+(apart from the documented managed-startup compatibility/performance shim in
+docs/UPSTREAM_CHANGES.md).
